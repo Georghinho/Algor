@@ -1,0 +1,13 @@
+﻿  Algor.cpp
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(15,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(16,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(36,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(57,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(58,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(87,60): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(87,60): warning C4267:         with
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(87,60): warning C4267:         [
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(87,60): warning C4267:             _Ty=int
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(87,60): warning C4267:         ]
+C:\Users\Егор\Desktop\algorithm\Algor\Algor\Algor.cpp(330,22): warning C4566: символ, представленный универсальным именем символа "\u2713", невозможно представить в текущей кодовой странице (1251)
+  Algor.vcxproj -> C:\Users\Егор\Desktop\algorithm\Algor\x64\Debug\Algor.exe

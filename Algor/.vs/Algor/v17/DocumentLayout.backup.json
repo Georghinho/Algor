@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0415\u0433\u043E\u0440\\Desktop\\algorithm\\Algor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68392F6D-E0C7-4DCE-9369-84957FF85285}|Algor\\Algor.vcxproj|C:\\Users\\\u0415\u0433\u043E\u0440\\Desktop\\algorithm\\Algor\\Algor\\Algor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68392F6D-E0C7-4DCE-9369-84957FF85285}|Algor\\Algor.vcxproj|solutionrelative:Algor\\Algor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 558,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Algor.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0433\u043E\u0440\\Desktop\\algorithm\\Algor\\Algor\\Algor.cpp",
+              "RelativeDocumentMoniker": "Algor\\Algor.cpp",
+              "ToolTip": "C:\\Users\\\u0415\u0433\u043E\u0440\\Desktop\\algorithm\\Algor\\Algor\\Algor.cpp",
+              "RelativeToolTip": "Algor\\Algor.cpp",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAmwJ8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-23T13:40:54.783Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
